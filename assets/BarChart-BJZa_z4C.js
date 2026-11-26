@@ -1,0 +1,1 @@
+import{ao as a,X as i,Y as s,B as t,an as e}from"./index-8MW2sImn.js";var o=a({chartName:"BarChart",GraphicalChild:t,defaultTooltipEventType:"axis",validateTooltipEventTypes:["axis","item"],axisComponents:[{axisType:"xAxis",AxisComp:i},{axisType:"yAxis",AxisComp:s}],formatAxisMap:e});export{o as B};
